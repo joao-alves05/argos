@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+
+# Segredos e dados locais
+.env
+.env.*
+*.pem
+*.key
+.claude/
+config.json
+!config.exemplo.json
+termos*.txt
