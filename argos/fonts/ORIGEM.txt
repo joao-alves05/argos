@@ -1,0 +1,5 @@
+DejaVuSans-Bold.ttf
+Versao 2.37 da familia DejaVu (projeto oficial: https://github.com/dejavu-fonts/dejavu-fonts).
+Arquivo tirado de dejavu-fonts-ttf-2.37.zip, sem alteracao.
+Licenca: LICENSE-DejaVu.txt (Bitstream Vera + dominio publico).
+Uso: so as letras "z" do olho dormindo.
